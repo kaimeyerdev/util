@@ -43,6 +43,7 @@ _devcontainer() {
     fi
 
     cp -r $source_dir/template/.devcontainer $dest_dir/.devcontainer
+    devcontainer build $dest_dir
     devcontainer open $dest_dir
 }
 
